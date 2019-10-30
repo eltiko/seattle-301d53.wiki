@@ -14,5 +14,11 @@ the recommended way is to use the script tag.
 "Handlebars builds on the best features of Mustache. And one these is the concept of context - the object where properties you include in curly braces are looked up. Every template you write has a context. On the top level, this is the JavaScript object that you pass to the compiled template. But helpers like #each or #with modify it, so that you can access the properties of the iterated object directly. The next example will make things clearer."
 ## Helpers
 "Handlebars doesn't allow you to write JavaScript directly within templates. Instead, it gives you helpers. These are JavaScript functions that you can call from your templates, and help you reuse code and create complex templates. To call a helper, just use it as an expression - {{helpername}}. You can pass parameters as well - {{helpername 12345}}, which are passed as parameters to your helper function.
-
 To create a helper, use the registerHelper function. See the example below, which demonstrates a creating a helper, and a number of Handlebars' built-in ones:"
+
+# THe Flexbox
+The flexbox is a model of the setting.
+Pour cela, il suffit d'appliquer la propriété d'affichage: flex un conteneur et tous ses enfants deviennent des boites flexibles.
+nous distinguons:
+  la propriété flex-direction nous permet de définir l'axe principal des éléments flexibles avec les directions: ligne, ligne-inverse, colonne, colonne-inverse ...
+la propriété de l'ordre permet de choisir l'ordre d'affichage des éléments ...
